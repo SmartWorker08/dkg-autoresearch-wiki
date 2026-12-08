@@ -1,0 +1,32 @@
+{
+  "name": "dkg-autoresearch-wiki",
+  "version": "0.1.0",
+  "description": "Agent-first LLM-Wiki and autoresearch memory layer for OriginTrail DKG v10 Working Memory (WM) and Shared Working Memory (SWM) via MCP and CLI.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "dkg-autoresearch-wiki": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/integration.test.mjs",
+    "demo": "node scripts/demo.mjs",
+    "mcp": "node src/mcp-server.mjs"
+  },
+  "keywords": [
+    "origintrail",
+    "dkg",
+    "dkg-v10",
+    "mcp",
+    "llm-wiki",
+    "autoresearch",
+    "working-memory",
+    "shared-memory"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SmartWorker08/dkg-autoresearch-wiki.git"
+  }
+}
